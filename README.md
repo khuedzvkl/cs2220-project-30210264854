@@ -13,9 +13,10 @@ python dashboard.py
 python build_english_report.py
 ```
 
-`main.py` regenerates the CSV result tables in `data/` and six 300-DPI figures in `figures/`. `dashboard.py` writes the standalone interactive Bokeh file `figures/interactive_option_dashboard.html`. The report builder uses those reproducible outputs to create `report/06_30210264854_Nguyen_Tien_Khue_Final_Report.docx`.
-
-The notebook is an executable entry point for the same analysis. In Jupyter, use **Restart Kernel and Run All** on `notebooks/main_analysis.ipynb`.
+- `main.py` regenerates the CSV result tables in `data/` and six 300-DPI figures in `figures/`. Also writes `data/verification_checks.csv` which confirms key computations.
+- `dashboard.py` writes the standalone interactive Bokeh file `figures/interactive_option_dashboard.html`.
+- The report builder uses those reproducible outputs to create `report/06_30210264854_Nguyen_Tien_Khue_Final_Report.docx`.
+- In Jupyter, use **Restart Kernel and Run All** on `notebooks/main_analysis.ipynb`.
 
 ## Verification
 
