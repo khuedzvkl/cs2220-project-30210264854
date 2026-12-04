@@ -18,7 +18,9 @@ def render():
  c,d,g=call(sS.value,125,.0425,.75,sv.value);info.text=f'<b>At S={sS.value:.0f}, sigma={sv.value:.2f}</b>: Call = ${c:.4f}; Delta = {d:.6f}; Gamma = {g:.8f}'
 render()
 callback=CustomJS(args=dict(source=line.data_source,spot=sS,vol=sv,info=info),code="""
-const N=x=>0.5*(1+Math.erf(x/Math.sqrt(2))); const phi=x=>Math.exp(-x*x/2)/Math.sqrt(2*Math.PI);
+// JavaScript has no standard Math.erf, so keep this self-contained approximation.
+const erf=x=>{const s=x<0?-1:1,a=Math.abs(x),t=1/(1+0.3275911*a);const y=1-(((((1.061405429*t-1.453152027)*t+1.421413741)*t-0.284496736)*t+0.254829592)*t)*Math.exp(-a*a);return s*y};
+const N=x=>0.5*(1+erf(x/Math.sqrt(2))); const phi=x=>Math.exp(-x*x/2)/Math.sqrt(2*Math.PI);
 const K=125,r=.0425,T=.75,v=vol.value; const xs=source.data.x; const ys=[];
 for (const S of xs) { const d1=(Math.log(S/K)+(r+.5*v*v)*T)/(v*Math.sqrt(T)); const d2=d1-v*Math.sqrt(T); ys.push(S*N(d1)-K*Math.exp(-r*T)*N(d2)); }
 source.data.y=ys; source.change.emit(); const S=spot.value; const d1=(Math.log(S/K)+(r+.5*v*v)*T)/(v*Math.sqrt(T));
