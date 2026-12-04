@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>CS 2220 Option Pricer</title>
+    <style>
+      html, body {
+        box-sizing: border-box;
+        display: flow-root;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+    <script type="text/javascript" src="https://cdn.bokeh.org/bokeh/release/bokeh-3.4.3.min.js"></script>
+    <script type="text/javascript" src="https://cdn.bokeh.org/bokeh/release/bokeh-widgets-3.4.3.min.js"></script>
+    <script type="text/javascript">
+        Bokeh.set_log_level("info");
+    </script>
+  </head>
+  <body>
+    <div id="d875a062-5c0d-4339-aa7e-1ad104307dd7" data-root-id="p1048" style="display: contents;"></div>
+  
+    <script type="application/json" id="b41b30e4-d82e-4566-97a9-b89b7ff2b8d6">
+      {"b28e8c8c-6d36-4456-b8f1-4ebd735f2f40":{"version":"3.4.3","title":"Bokeh Application","roots":[{"type":"object","name":"Column","id":"p1048","attributes":{"children":[{"type":"object","name":"Row","id":"p1047","attributes":{"children":[{"type":"object","name":"Slider","id":"p1001","attributes":{"js_property_callbacks":{"type":"map","entries":[["change:value",[{"type":"object","name":"CustomJS","id":"p1046","attributes":{"args":{"type":"map","entries":[["source",{"type":"object","name":"ColumnDataSource","id":"p1036","attributes":{"selected":{"type":"object","name":"Selection","id":"p1037","attributes":{"indices":[],"line_indices":[]}},"selection_policy":{"type":"object","name":"UnionRenderers","id":"p1038"},"data":{"type":"map","entries":[["x",[60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200]],["y",[0.023128720651380108,0.02866926267308928,0.03529285103754021,0.04316059617023715,0.05244897699157647,0.06335014882888834,0.07607212649035755,0.09083883579224439,0.10789002879938114,0.1274810600662013,0.14988252320658657,0.17537974913045895,0.20427216922277225,0.23687254857073414,0.2735060960362281,0.3145094594964788,0.36022961591761504,0.41102266706699586,0.4672525526030613,0.5292896930008979,0.5975095752783703,0.6722912947867892,0.7540160664296609,0.8430657185846471,0.9398211827420697,1.044660991454018,1.1579597966288908,1.2800869195257274,1.411404943019953,1.552268355846799,1.7030222575976062,1.8640011322682373,2.035527697152551,2.2179118328549166,2.411449599177672,2.616422340636923,2.8330958843825975,3.0617198323596213,3.3025269486514404,3.5557326421059763,3.8215345435590287,4.1001121762500965,4.3916267173686485,4.6962208480817225,5.014018688873016,5.345125816572413,5.689629359069389,6.047598163384841,6.419083032518351,6.8041170262915145,7.202715821266871,7.614878124734851,8.04058613772159,8.479806061976966,8.932488645947984,9.398569764826078,9.87797102987146,10.37060042236103,10.876352947673766,11.395111305215345,11.926746570088142,12.471118882631053,13.02807814218184,13.597464701649962,14.17911005972855,14.772837547816117,15.378463008960928,15.995795466381615,16.624637779353336,17.264787284480633,17.916036420602254,18.578173335790154,19.25098247511295,19.934245148032844,20.627740074493985,21.331243908938248,22.04453174165232,22.767377577006556,23.49955478829176,24.240836548995645,24.99099624048327,25.74980783616114,26.51704626230601,27.292487735833774,28.075910079366537,28.867093014030118,29.665818430480073,30.471870638710115,31.28503659724676,32.105106122374565,32.93187207807128,33.76513054735966,34.604680985804166,35.45032635789835,36.30187325709707,37.15913201025698,38.02191676724816,38.89004557649912,39.76334044723188,40.64162739913468,41.5247365002091,42.412501893514886,43.30476181351831,44.20135859273448,45.10213865933292,46.006952526356116,46.91565477317833,47.828104019810866,48.74416289463488,49.66369799612161,50.58657984907323,51.51268285589667,52.44188524339562,53.37406900554498,54.30911984268478,55.24692709755162,56.18738368853796,57.13038604055109,58.07583401381879,59.023630830968756,59.97368300268769,60.92590025224533,61.88019543914997,62.836484482182996,63.7946862820414,64.75472264380117,65.71651819939632,66.68000033029418,67.64509909053085,68.6117471302582,69.5798796199383,70.54943417530997,71.52035078323848,72.49257172854948,73.4660415219358,74.44070682901668,75.41651640061913,76.39342100434197,77.37137335745504,78.35032806117758,79.3302415363738]]]}}}],["spot",{"id":"p1001"}],["vol",{"type":"object","name":"Slider","id":"p1002","attributes":{"js_property_callbacks":{"type":"map","entries":[["change:value",[{"id":"p1046"}]]]},"title":"Volatility sigma","start":0.05,"end":1,"value":0.3,"step":0.01}}],["info",{"type":"object","name":"Div","id":"p1045","attributes":{"width":650,"text":"&lt;b&gt;At S=120, sigma=0.30&lt;/b&gt;: Call = $11.9267; Delta = 0.538028; Gamma = 0.01273790"}}]]},"code":"\nconst N=x=&gt;0.5*(1+Math.erf(x/Math.sqrt(2))); const phi=x=&gt;Math.exp(-x*x/2)/Math.sqrt(2*Math.PI);\nconst K=125,r=.0425,T=.75,v=vol.value; const xs=source.data.x; const ys=[];\nfor (const S of xs) { const d1=(Math.log(S/K)+(r+.5*v*v)*T)/(v*Math.sqrt(T)); const d2=d1-v*Math.sqrt(T); ys.push(S*N(d1)-K*Math.exp(-r*T)*N(d2)); }\nsource.data.y=ys; source.change.emit(); const S=spot.value; const d1=(Math.log(S/K)+(r+.5*v*v)*T)/(v*Math.sqrt(T));\nconst d2=d1-v*Math.sqrt(T); const c=S*N(d1)-K*Math.exp(-r*T)*N(d2); const g=phi(d1)/(S*v*Math.sqrt(T));\ninfo.text=`&lt;b&gt;At S=${S.toFixed(0)}, sigma=${v.toFixed(2)}&lt;/b&gt;: Call = $${c.toFixed(4)}; Delta = ${N(d1).toFixed(6)}; Gamma = ${g.toFixed(8)}`;\n"}}]]]},"title":"Spot S","start":60,"end":200,"value":120}},{"id":"p1002"}]}},{"id":"p1045"},{"type":"object","name":"Figure","id":"p1003","attributes":{"width":650,"height":320,"x_range":{"type":"object","name":"DataRange1d","id":"p1004"},"y_range":{"type":"object","name":"DataRange1d","id":"p1005"},"x_scale":{"type":"object","name":"LinearScale","id":"p1013"},"y_scale":{"type":"object","name":"LinearScale","id":"p1014"},"title":{"type":"object","name":"Title","id":"p1006","attributes":{"text":"European call price by spot"}},"renderers":[{"type":"object","name":"GlyphRenderer","id":"p1042","attributes":{"data_source":{"id":"p1036"},"view":{"type":"object","name":"CDSView","id":"p1043","attributes":{"filter":{"type":"object","name":"AllIndices","id":"p1044"}}},"glyph":{"type":"object","name":"Line","id":"p1039","attributes":{"x":{"type":"field","field":"x"},"y":{"type":"field","field":"y"},"line_color":"#2456a6","line_width":3}},"nonselection_glyph":{"type":"object","name":"Line","id":"p1040","attributes":{"x":{"type":"field","field":"x"},"y":{"type":"field","field":"y"},"line_color":"#2456a6","line_alpha":0.1,"line_width":3}},"muted_glyph":{"type":"object","name":"Line","id":"p1041","attributes":{"x":{"type":"field","field":"x"},"y":{"type":"field","field":"y"},"line_color":"#2456a6","line_alpha":0.2,"line_width":3}}}}],"toolbar":{"type":"object","name":"Toolbar","id":"p1012","attributes":{"tools":[{"type":"object","name":"PanTool","id":"p1025"},{"type":"object","name":"WheelZoomTool","id":"p1026","attributes":{"renderers":"auto"}},{"type":"object","name":"BoxZoomTool","id":"p1027","attributes":{"overlay":{"type":"object","name":"BoxAnnotation","id":"p1028","attributes":{"syncable":false,"level":"overlay","visible":false,"left":{"type":"number","value":"nan"},"right":{"type":"number","value":"nan"},"top":{"type":"number","value":"nan"},"bottom":{"type":"number","value":"nan"},"left_units":"canvas","right_units":"canvas","top_units":"canvas","bottom_units":"canvas","line_color":"black","line_alpha":1.0,"line_width":2,"line_dash":[4,4],"fill_color":"lightgrey","fill_alpha":0.5}}}},{"type":"object","name":"SaveTool","id":"p1033"},{"type":"object","name":"ResetTool","id":"p1034"},{"type":"object","name":"HelpTool","id":"p1035"}]}},"left":[{"type":"object","name":"LinearAxis","id":"p1020","attributes":{"ticker":{"type":"object","name":"BasicTicker","id":"p1021","attributes":{"mantissas":[1,2,5]}},"formatter":{"type":"object","name":"BasicTickFormatter","id":"p1022"},"axis_label":"Call price","major_label_policy":{"type":"object","name":"AllLabels","id":"p1023"}}}],"below":[{"type":"object","name":"LinearAxis","id":"p1015","attributes":{"ticker":{"type":"object","name":"BasicTicker","id":"p1016","attributes":{"mantissas":[1,2,5]}},"formatter":{"type":"object","name":"BasicTickFormatter","id":"p1017"},"axis_label":"Spot","major_label_policy":{"type":"object","name":"AllLabels","id":"p1018"}}}],"center":[{"type":"object","name":"Grid","id":"p1019","attributes":{"axis":{"id":"p1015"}}},{"type":"object","name":"Grid","id":"p1024","attributes":{"dimension":1,"axis":{"id":"p1020"}}}]}}]}}]}}
+    </script>
+    <script type="text/javascript">
+      (function() {
+        const fn = function() {
+          Bokeh.safely(function() {
+            (function(root) {
+              function embed_document(root) {
+              const docs_json = document.getElementById('b41b30e4-d82e-4566-97a9-b89b7ff2b8d6').textContent;
+              const render_items = [{"docid":"b28e8c8c-6d36-4456-b8f1-4ebd735f2f40","roots":{"p1048":"d875a062-5c0d-4339-aa7e-1ad104307dd7"},"root_ids":["p1048"]}];
+              root.Bokeh.embed.embed_items(docs_json, render_items);
+              }
+              if (root.Bokeh !== undefined) {
+                embed_document(root);
+              } else {
+                let attempts = 0;
+                const timer = setInterval(function(root) {
+                  if (root.Bokeh !== undefined) {
+                    clearInterval(timer);
+                    embed_document(root);
+                  } else {
+                    attempts++;
+                    if (attempts > 100) {
+                      clearInterval(timer);
+                      console.log("Bokeh: ERROR: Unable to run BokehJS code because BokehJS library is missing");
+                    }
+                  }
+                }, 10, root)
+              }
+            })(window);
+          });
+        };
+        if (document.readyState != "loading") fn();
+        else document.addEventListener("DOMContentLoaded", fn);
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+check,computed,expected
+YTM at P=1000,0.05499999999999985,0.055
+sum weights,0.9999999999999999,1.0
+target return,0.095,0.095
+best central delta error,9.076073226310655e-13,0.0
