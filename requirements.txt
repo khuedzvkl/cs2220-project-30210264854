@@ -1,0 +1,5 @@
+numpy==2.0.2
+pandas
+matplotlib
+bokeh
+jupyter
